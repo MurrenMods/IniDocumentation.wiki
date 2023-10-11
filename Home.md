@@ -19,7 +19,7 @@ It is also recommended to use the development version of GIMI; This is still a f
 Generally, `.ini` files are config dictionary-style files; They are used in computers to store configuration and similar static information, in a key-value pair style. Many variants exist, usually depending on what program reads them. In the case of GIMI, a syntax applies that you need to know to understand the files; Read it in [[the Syntax chapter|O1. Syntax]]. You've probably seen the files before, in the mod folders.<br>
 As long as you know how to distinguish between sections and parameters, and how to write comments, you should be good. If you're interested, you can check the [Wikipedia page](https://en.wikipedia.org/wiki/INI_file) for more information on `.ini` files in general.
 Lastly, it's worth mentioning that while normal INI files are case-insensitive, in GIS the section names follow the PascalCase convention.
-<br><br><hr>
+<br><br>
 
 ### Sections
 Because each section has their own parameters and designed contents, we will discuss them each in their own chapter:<br>
