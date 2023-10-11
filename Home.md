@@ -10,7 +10,7 @@ This wiki was originally written in chinese; Later it has been translated and re
 This documentation was written for GIMI specifically; Some syntax may not apply to 3DMigoto. Most syntax will not apply in standard `.ini` files. <br>
 It is recommended to turn on file extensions in your explorer view. <br>
 It is also recommended to use the development version of GIMI; This is still a full release, but it will show errors on mods, which is useful to troubleshoot mistakes in your `.ini`s.
-<br><br><hr><hr>
+<br><br><hr>
 
 ## Overview
 
